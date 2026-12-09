@@ -90,9 +90,9 @@ def splice_vid():
     for i, clip_pos in enumerate(sequence):
         (s, e) = sections[clip_pos]
 
-        start_frame = int(current_runtime * framerate)
+        start_frame = int(current_runtime * framerate) + 1
         current_runtime += (e - s)
-        end_frame = int(current_runtime * framerate) - 1
+        end_frame = int(current_runtime * framerate)
 
         new_section_frames.append((start_frame, end_frame))
 
@@ -112,7 +112,7 @@ def splice_vid():
 
     output_file_lines.append("")
 
-    output_file_lines.append("[jumps]")
+    output_file_lines.append("[jump]")
     for src, dst in new_section_jumps:
         output_file_lines.append(f"s0.{src} s0.{dst}")
 
