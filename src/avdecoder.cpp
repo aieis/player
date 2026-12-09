@@ -1,3 +1,4 @@
+#ifdef BUILD_AV_DECODER
 #include "avdecoder.h"
 
 #include <chrono>
@@ -325,3 +326,5 @@ void AVDecoder::decode(AVCodecContext *dec_ctx, AVFrame *oframe,
 void AVDecoder::stop() { running = false; }
 
 bool AVDecoder::pop(frame_t &frame) { return frames.try_dequeue(frame); }
+
+#endif

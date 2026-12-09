@@ -234,10 +234,10 @@ int main(int argc, char **argv)
     argparse::ArgumentParser program("rrvp");
 
     program.add_argument("-m", "--movie")
-        .default_value(std::string{"./vid/vid.mp4"});
+        .default_value(std::string{"./resources/vid_shuffled.mp4"});
 
     program.add_argument("-s", "--spec")
-        .default_value("./vid/spec.txt");
+        .default_value("./resources/transition.txt");
 
     program.add_argument("-r", "--rotation")
         .default_value(0);

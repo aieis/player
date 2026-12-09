@@ -2,7 +2,7 @@ GLFWINC = $(shell pkg-config --cflags glfw3)
 GLFWLIB = $(shell pkg-config --libs glfw3)
 GLIBINC = $(shell pkg-config --cflags glib-2.0) 
 GLIBLIB = $(shell pkg-config --libs glib-2.0)
-GSTINC = $(shell pkg-config --cflags gstreamer-1.0)
+GSTINC = $(shell pkg-config --cflags gstreamer-1.0 gstreamer-app-1.0)
 GSTLIB = $(shell pkg-config --libs gstreamer-1.0 gstreamer-app-1.0)
 
 GTKINC =  $(shell pkg-config --cflags gtk+-2.0)
